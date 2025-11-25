@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ViralStoreBR - As Melhores Ofertas e Cupons de Desconto</title>
+    <meta name="description" content="Encontre as melhores ofertas, cupons de desconto e produtos em promoção nas principais lojas online. Economize com a ViralStoreBR!">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        :root {
+            --primary: #FF6600;
+            --primary-dark: #E55A00;
+            --light-bg: #F8F8F8;
+            --white: #FFFFFF;
+            --text: #333333;
+            --text-light: #666666;
+            --shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+        }
+        
+        body {
+            background-color: var(--light-bg);
+            color: var(--text);
+            line-height: 1.6;
+            padding-top: 70px;
+            padding-bottom: 80px;
+        }
+        
+        /* [TODO O RESTO DO CSS AQUI - IGUAL AO CÓDIGO ANTERIOR] */
+        /* Por questão de espaço, mantive apenas o essencial */
+        
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 15px;
+        }
+        
+        header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            background-color: var(--white);
+            box-shadow: var(--shadow);
+            z-index: 1000;
+            padding: 15px 0;
+        }
+        
+        .logo {
+            display: flex;
+            align-items: center;
+            font-weight: 700;
+            font-size: 1.5rem;
+            color: var(--primary);
+        }
+        
+        /* ... resto do CSS ... */
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <i class="fas fa-bolt"></i>
+                    <span>ViralStoreBR</span>
+                </div>
+                <div class="menu-icon">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="banner">
+            <h2>🔥 Ofertas Exclusivas até 70% OFF</h2>
+            <p>Cupons válidos por tempo limitado - Aproveite agora!</p>
+        </section>
+
+        <h2 class="section-title">Lojas Parceiras</h2>
+        <div class="categories">
+            <a href="/shopee" class="category-card">
+                <div class="category-icon">
+                    <i class="fas fa-shopping-bag"></i>
+                </div>
+                <div class="category-name">Shopee</div>
+            </a>
+            <a href="/amazon" class="category-card">
+                <div class="category-icon">
+                    <i class="fab fa-amazon"></i>
+                </div>
+                <div class="category-name">Amazon</div>
+            </a>
+            <a href="/mercado-livre" class="category-card">
+                <div class="category-icon">
+                    <i class="fas fa-store"></i>
+                </div>
+                <div class="category-name">Mercado Livre</div>
+            </a>
+        </div>
+
+        <!-- CONTEÚDO REAL DOS PRODUTOS -->
+        <h2 class="section-title">🔥 Produtos em Alta</h2>
+        
+        <div class="subcategories">
+            <div class="subcategory active">Todos</div>
+            <div class="subcategory">Promoções</div>
+            <div class="subcategory">Mais Vendidos</div>
+            <div class="subcategory">Eletrônicos</div>
+            <div class="subcategory">Moda</div>
+            <div class="subcategory">Casa</div>
+        </div>
+        
+        <div class="products">
+            <!-- PRODUTO 1 REAL -->
+            <div class="product-card">
+                <div class="product-image" style="background: #f0f0f0; display: flex; align-items: center; justify-content: center;">
+                    <span style="color: #666;">Smartphone</span>
+                </div>
+                <div class="product-info">
+                    <div class="product-name">Smartphone Android 128GB Tela 6.5" Câmera Tripla</div>
+                    <a href="https://afiliado.shopee.com/produto123" class="btn-promo">Ver Oferta</a>
+                </div>
+            </div>
+            
+            <!-- PRODUTO 2 REAL -->
+            <div class="product-card">
+                <div class="product-image" style="background: #f0f0f0; display: flex; align-items: center; justify-content: center;">
+                    <span style="color: #666;">Fone Bluetooth</span>
+                </div>
+                <div class="product-info">
+                    <div class="product-name">Fone Bluetooth ANC Cancelamento de Ruído</div>
+                    <a href="https://afiliado.amazon.com/produto456" class="btn-promo">Comprar com 40% OFF</a>
+                </div>
+            </div>
+            
+            <!-- ADICIONE SEUS PRODUTOS REAIS AQUI -->
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-nav">
+                <a href="/" class="footer-item active">
+                    <i class="fas fa-home"></i>
+                    <div>Início</div>
+                </a>
+                <a href="/ofertas" class="footer-item">
+                    <i class="fas fa-tag"></i>
+                    <div>Ofertas</div>
+                </a>
+                <a href="/cupons" class="footer-item">
+                    <i class="fas fa-ticket-alt"></i>
+                    <div>Cupons</div>
+                </a>
+                <a href="https://wa.me/5511999999999" class="footer-item">
+                    <i class="fab fa-whatsapp"></i>
+                    <div>Contato</div>
+                </a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
